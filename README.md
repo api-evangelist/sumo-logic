@@ -124,7 +124,7 @@ Everything profiled for Sumo Logic is published on APIs.io rather than in this r
 - [Sumo Logic App Management API](https://apis.io/apis/sumo-logic/sumo-logic-app-management-api/) — App installation API. View and install Sumo Logic Applications that deliver out-of-the-box dashboards, saved searches, and field extraction for popular data…
 - [Sumo Logic budget management API](https://apis.io/apis/sumo-logic/sumo-logic-budget-management-api/) — Budget Management API.
 - [Sumo Logic Connection Management API](https://apis.io/apis/sumo-logic/sumo-logic-connection-management-api/) — Connection management API. Set up connections to send alerts to other tools. For more information, see Connections and Integrations.
-- [Sumo Logic Content Management API](https://apis.io/apis/sumo-logic/sumo-logic-content-management-api/) — Content management API.
+- [Sumo Logic Content Management API](https://apis.io/apis/sumo-logic/sumo-logic-content-management-api/) — Content management API. You can export, import, delete and copy content in your organization’s Library. For more information, see Library. You can perform…
 - [Sumo Logic Content Permissions API](https://apis.io/apis/sumo-logic/sumo-logic-content-permissions-api/) — Content permissions API. You can share your folders, searches, and dashboards with specific users or roles. For more information, see Share Content. You can…
 - [Sumo Logic event analytics API](https://apis.io/apis/sumo-logic/sumo-logic-event-analytics-api/) — Event Analytics (Beta) API. APIs for interacting with events in Sumo Logic.
 - [Sumo Logic Password Policy API](https://apis.io/apis/sumo-logic/sumo-logic-password-policy-api/) — Password Policy Management API The password policy controls how user passwords are managed. The "Manage Password Policy" role capability is required to…
@@ -154,12 +154,6 @@ Individual events and webhooks the provider emits.
 - [servicenow-incident](https://apis.io/channels/sumo-logic/servicenow-incident/)
 - [slack](https://apis.io/channels/sumo-logic/slack/)
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/sumo-logic/](https://apis.io/graphqls/sumo-logic/sumo-logic-graphql/)
-
 #### MCP servers (1)
 
 Model Context Protocol servers that expose the API to agents.
@@ -172,12 +166,36 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Sumo Logic Agentic Access](https://apis.io/agentic-access/sumo-logic/sumo-logic-agentic-access/)
 
-#### JSON Schema (2)
+#### JSON Schema (122)
 
 The data models the API reads and writes.
 
-- [Sumo Logic Monitor](https://apis.io/schemas/sumo-logic/sumo-logic-monitor/)
-- [Sumo Logic User](https://apis.io/schemas/sumo-logic/sumo-logic-user/)
+- [AccessKey](https://apis.io/schemas/sumo-logic/sumo-logic-access-key/)
+- [AccessKeyCreateRequest](https://apis.io/schemas/sumo-logic/sumo-logic-access-key-create-request/)
+- [AccessKeyPublic](https://apis.io/schemas/sumo-logic/sumo-logic-access-key-public/)
+- [AccessKeyUpdateRequest](https://apis.io/schemas/sumo-logic/sumo-logic-access-key-update-request/)
+- [AccessKeysLifetimePolicy](https://apis.io/schemas/sumo-logic/sumo-logic-access-keys-lifetime-policy/)
+- [ArchiveJob](https://apis.io/schemas/sumo-logic/sumo-logic-archive-job/)
+- [AsyncInstallAppJobStatus](https://apis.io/schemas/sumo-logic/sumo-logic-async-install-app-job-status/)
+- [AsyncInstallAppRequest](https://apis.io/schemas/sumo-logic/sumo-logic-async-install-app-request/)
+- [AsyncJobStatus](https://apis.io/schemas/sumo-logic/sumo-logic-async-job-status/)
+- [AsyncUninstallAppJobStatus](https://apis.io/schemas/sumo-logic/sumo-logic-async-uninstall-app-job-status/)
+- [AsyncUpgradeAppJobStatus](https://apis.io/schemas/sumo-logic/sumo-logic-async-upgrade-app-job-status/)
+- [AsyncUpgradeAppRequest](https://apis.io/schemas/sumo-logic/sumo-logic-async-upgrade-app-request/)
+- [BaseDataMaskingRuleDefinition](https://apis.io/schemas/sumo-logic/sumo-logic-base-data-masking-rule-definition/)
+- [BaseMacroRequest](https://apis.io/schemas/sumo-logic/sumo-logic-base-macro-request/)
+- [BeginAsyncJobResponse](https://apis.io/schemas/sumo-logic/sumo-logic-begin-async-job-response/)
+- [BucketDefinition](https://apis.io/schemas/sumo-logic/sumo-logic-bucket-definition/)
+- [BuiltinField](https://apis.io/schemas/sumo-logic/sumo-logic-builtin-field/)
+- [ChildUsageDetailsRequest](https://apis.io/schemas/sumo-logic/sumo-logic-child-usage-details-request/)
+- [ChildUsageDetailsResponse](https://apis.io/schemas/sumo-logic/sumo-logic-child-usage-details-response/)
+- [ContentCopyParams](https://apis.io/schemas/sumo-logic/sumo-logic-content-copy-params/)
+- [ContentList](https://apis.io/schemas/sumo-logic/sumo-logic-content-list/)
+- [CreateArchiveJobRequest](https://apis.io/schemas/sumo-logic/sumo-logic-create-archive-job-request/)
+- [CreateDataForwardingRule](https://apis.io/schemas/sumo-logic/sumo-logic-create-data-forwarding-rule/)
+- [CreateDeletionRuleRequest](https://apis.io/schemas/sumo-logic/sumo-logic-create-deletion-rule-request/)
+- [CreatePartitionDefinition](https://apis.io/schemas/sumo-logic/sumo-logic-create-partition-definition/)
+- …and 97 more published on APIs.io
 
 #### JSON Structure (1)
 
@@ -235,6 +253,37 @@ Postman and Open Collection request collections.
 - [Sumo Logic accessKeyManagement logSearchesEstimatedUsage API](https://apis.io/collections/sumo-logic/open-sumo-logic-logsearchesestimatedusage-api/)
 - …and 38 more published on APIs.io
 
+#### Overlays (57)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Sumo Logic Accesskeymanagement Api Phrasing Overlay](https://apis.io/overlays/sumo-logic/sumo-logic-accesskeymanagement-api-phrasing-overlay/)
+- [Sumo Logic Account Management Api Phrasing Overlay](https://apis.io/overlays/sumo-logic/sumo-logic-account-management-api-phrasing-overlay/)
+- [Sumo Logic App Management Api Phrasing Overlay](https://apis.io/overlays/sumo-logic/sumo-logic-app-management-api-phrasing-overlay/)
+- [Sumo Logic Appmanagementv2 Api Phrasing Overlay](https://apis.io/overlays/sumo-logic/sumo-logic-appmanagementv2-api-phrasing-overlay/)
+- [Sumo Logic Archivemanagement Api Phrasing Overlay](https://apis.io/overlays/sumo-logic/sumo-logic-archivemanagement-api-phrasing-overlay/)
+- [Sumo Logic Budget Management Api Phrasing Overlay](https://apis.io/overlays/sumo-logic/sumo-logic-budget-management-api-phrasing-overlay/)
+- [Sumo Logic Collectors Api Phrasing Overlay](https://apis.io/overlays/sumo-logic/sumo-logic-collectors-api-phrasing-overlay/)
+- [Sumo Logic Connection Management Api Phrasing Overlay](https://apis.io/overlays/sumo-logic/sumo-logic-connection-management-api-phrasing-overlay/)
+- [Sumo Logic Content Api Phrasing Overlay](https://apis.io/overlays/sumo-logic/sumo-logic-content-api-phrasing-overlay/)
+- [Sumo Logic Content Management Api Phrasing Overlay](https://apis.io/overlays/sumo-logic/sumo-logic-content-management-api-phrasing-overlay/)
+- [Sumo Logic Content Permissions Api Phrasing Overlay](https://apis.io/overlays/sumo-logic/sumo-logic-content-permissions-api-phrasing-overlay/)
+- [Sumo Logic Dashboardmanagement Api Phrasing Overlay](https://apis.io/overlays/sumo-logic/sumo-logic-dashboardmanagement-api-phrasing-overlay/)
+- [Sumo Logic Datadeletionrules Api Phrasing Overlay](https://apis.io/overlays/sumo-logic/sumo-logic-datadeletionrules-api-phrasing-overlay/)
+- [Sumo Logic Datamaskingmanagement Api Phrasing Overlay](https://apis.io/overlays/sumo-logic/sumo-logic-datamaskingmanagement-api-phrasing-overlay/)
+- [Sumo Logic Dynamicparsingrulemanagement Api Phrasing Overlay](https://apis.io/overlays/sumo-logic/sumo-logic-dynamicparsingrulemanagement-api-phrasing-overlay/)
+- [Sumo Logic Event Analytics Api Phrasing Overlay](https://apis.io/overlays/sumo-logic/sumo-logic-event-analytics-api-phrasing-overlay/)
+- [Sumo Logic Extractionrulemanagement Api Phrasing Overlay](https://apis.io/overlays/sumo-logic/sumo-logic-extractionrulemanagement-api-phrasing-overlay/)
+- [Sumo Logic Fieldmanagementv1 Api Phrasing Overlay](https://apis.io/overlays/sumo-logic/sumo-logic-fieldmanagementv1-api-phrasing-overlay/)
+- [Sumo Logic Foldermanagement Api Phrasing Overlay](https://apis.io/overlays/sumo-logic/sumo-logic-foldermanagement-api-phrasing-overlay/)
+- [Sumo Logic Healthevents Api Phrasing Overlay](https://apis.io/overlays/sumo-logic/sumo-logic-healthevents-api-phrasing-overlay/)
+- [Sumo Logic Ingestbudgetmanagementv2 Api Phrasing Overlay](https://apis.io/overlays/sumo-logic/sumo-logic-ingestbudgetmanagementv2-api-phrasing-overlay/)
+- [Sumo Logic Logsdataforwardingmanagement Api Phrasing Overlay](https://apis.io/overlays/sumo-logic/sumo-logic-logsdataforwardingmanagement-api-phrasing-overlay/)
+- [Sumo Logic Logsearchesestimatedusage Api Phrasing Overlay](https://apis.io/overlays/sumo-logic/sumo-logic-logsearchesestimatedusage-api-phrasing-overlay/)
+- [Sumo Logic Logsearchesmanagement Api Phrasing Overlay](https://apis.io/overlays/sumo-logic/sumo-logic-logsearchesmanagement-api-phrasing-overlay/)
+- [Sumo Logic Lookupmanagement Api Phrasing Overlay](https://apis.io/overlays/sumo-logic/sumo-logic-lookupmanagement-api-phrasing-overlay/)
+- …and 32 more published on APIs.io
+
 #### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
@@ -277,24 +326,31 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://help.sumologic.com/docs/api/)
 - [Getting started](https://help.sumologic.com/docs/api/about-apis/getting-started/)
 - [Pricing](https://www.sumologic.com/pricing)
+- [Sign up](https://www.sumologic.com/sign-up)
+- [Support](https://support.sumologic.com/)
+- [Changelog](https://www.sumologic.com/help/docs/release-notes/)
 - [Blog](https://www.sumologic.com/blog/)
+- [Security](https://www.sumologic.com/platform/security)
+- [Compliance](https://trust.sumologic.com/)
+- [Terms of service](https://www.sumologic.com/legal/terms-conditions)
+- [Privacy policy](https://www.sumologic.com/legal/privacy-statement)
 - [GitHub](https://github.com/sumologic)
 - [Status](https://status.sumologic.com)
 
 ## API Evangelist rating
 
-**Kin Score 48.1** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 46.1** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 68.3 |
-| Contract quality | 66.0 |
+| Discoverability | 75.0 |
+| Contract quality | 68.1 |
 | Contract governance | 13.6 |
-| Operational transparency | 26.3 |
+| Operational transparency | 26.2 |
 | Developer ergonomics | 52.4 |
-| Access clarity | 39.5 |
+| Access clarity | 27.7 |
 
-**Agent readiness 45.1** — agent-ready (gated down from agent-native)
+**Agent readiness 50.5** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -305,9 +361,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | partial |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -315,12 +371,17 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | verified |
-| Dynamic Client Registration | — |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 21.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 15.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sumo-logic/](https://apis.io/providers/sumo-logic/).
 
