@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Sumo Logic is a cloud-native, machine data analytics platform delivering real-time, continuous intelligence for operations, security, and business insights. It provides a comprehensive REST API with 289 endpoints spanning log analytics, dashboards, monitors, roles, users, metrics, traces, and more.
+Sumo Logic is a cloud-native, machine data analytics platform delivering real-time, continuous intelligence for operations, security, and business insights. It provides a comprehensive REST API with 289 endpoints spanning log analytics, dashboards, monitors, roles, users, metrics, traces, and more. The platform enables organizations to collect, store, and analyze massive volumes of log and event data, offering powerful search, visualization, and alerting capabilities that help teams monitor infrastructure, detect security threats, and gain operational insights across hybrid cloud environments.
 
 **Areas:** Logging · Observability · Security · Monitoring · Analytics · DevOps · SIEM
 
@@ -166,7 +166,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Sumo Logic Agentic Access](https://apis.io/agentic-access/sumo-logic/sumo-logic-agentic-access/)
 
-#### JSON Schema (122)
+#### JSON Schema (224)
 
 The data models the API reads and writes.
 
@@ -175,6 +175,11 @@ The data models the API reads and writes.
 - [AccessKeyPublic](https://apis.io/schemas/sumo-logic/sumo-logic-access-key-public/)
 - [AccessKeyUpdateRequest](https://apis.io/schemas/sumo-logic/sumo-logic-access-key-update-request/)
 - [AccessKeysLifetimePolicy](https://apis.io/schemas/sumo-logic/sumo-logic-access-keys-lifetime-policy/)
+- [AccountStatusResponse](https://apis.io/schemas/sumo-logic/sumo-logic-account-status-response/)
+- [AllowlistedUserResult](https://apis.io/schemas/sumo-logic/sumo-logic-allowlisted-user-result/)
+- [AllowlistingStatus](https://apis.io/schemas/sumo-logic/sumo-logic-allowlisting-status/)
+- [App](https://apis.io/schemas/sumo-logic/sumo-logic-app/)
+- [AppInstallRequest](https://apis.io/schemas/sumo-logic/sumo-logic-app-install-request/)
 - [ArchiveJob](https://apis.io/schemas/sumo-logic/sumo-logic-archive-job/)
 - [AsyncInstallAppJobStatus](https://apis.io/schemas/sumo-logic/sumo-logic-async-install-app-job-status/)
 - [AsyncInstallAppRequest](https://apis.io/schemas/sumo-logic/sumo-logic-async-install-app-request/)
@@ -187,15 +192,10 @@ The data models the API reads and writes.
 - [BeginAsyncJobResponse](https://apis.io/schemas/sumo-logic/sumo-logic-begin-async-job-response/)
 - [BucketDefinition](https://apis.io/schemas/sumo-logic/sumo-logic-bucket-definition/)
 - [BuiltinField](https://apis.io/schemas/sumo-logic/sumo-logic-builtin-field/)
+- [ChangeEmailRequest](https://apis.io/schemas/sumo-logic/sumo-logic-change-email-request/)
 - [ChildUsageDetailsRequest](https://apis.io/schemas/sumo-logic/sumo-logic-child-usage-details-request/)
 - [ChildUsageDetailsResponse](https://apis.io/schemas/sumo-logic/sumo-logic-child-usage-details-response/)
-- [ContentCopyParams](https://apis.io/schemas/sumo-logic/sumo-logic-content-copy-params/)
-- [ContentList](https://apis.io/schemas/sumo-logic/sumo-logic-content-list/)
-- [CreateArchiveJobRequest](https://apis.io/schemas/sumo-logic/sumo-logic-create-archive-job-request/)
-- [CreateDataForwardingRule](https://apis.io/schemas/sumo-logic/sumo-logic-create-data-forwarding-rule/)
-- [CreateDeletionRuleRequest](https://apis.io/schemas/sumo-logic/sumo-logic-create-deletion-rule-request/)
-- [CreatePartitionDefinition](https://apis.io/schemas/sumo-logic/sumo-logic-create-partition-definition/)
-- …and 97 more published on APIs.io
+- …and 199 more published on APIs.io
 
 #### JSON Structure (1)
 
